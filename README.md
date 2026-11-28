@@ -74,13 +74,17 @@ Another somewhat useful app, this time using React to manipulate the DOM. The as
 https://webshare.mah.se/aq9300/DA281A/inlamningar/inl5/index.html?search=
 
 ### Assignment 6 - Project (API Remix)
-To be updated.
+For my API remix I decided to make an app that combines the leaflet API (for maps) with the EBird API (for bird obeservations) along with the Xeno Canto API (for bird sounds). Ultimately allowing users to see recent bird sightings in their area as well as hear how the species sound and read some very brief information about the bird species. I picked these API:s since I have a partner that loves birds, and wanted to make something she would enjoy toying around with to learn more about local bird species and how they sound.
 
 #### Image
-To be uploaded.
+##### Desktop
+<img src="https://github.com/Snicon/DA281A_Web-Development-II/blob/main/Assignment%20images/inl6-desktop.png?raw=true" width="600"/>
+
+##### Mobile
+<img src="https://github.com/Snicon/DA281A_Web-Development-II/blob/main/Assignment%20images/inl6-mobile.png?raw=true" width="600"/>
 
 ##### URL
-To be uploaded.
+https://webshare.mah.se/aq9300/DA281A/inlamningar/inl6/index.html
 
 ## Progress & grades
 Grading scale for the course and all assignments is UG (Pass/Fail).
