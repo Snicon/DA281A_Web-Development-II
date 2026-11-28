@@ -92,7 +92,7 @@ Grading scale for the course and all assignments is UG (Pass/Fail).
 | Assignment 1      | &#9745;   | G          | G (Pass)            |
 | Assignment 2      | &#9745;   | G          | G (Pass)            |
 | Assignment 3      | &#9745;   | G          | G (Pass)            |
-| Assignment 4      | &#9745;   | -          | G (Pass)            |
+| Assignment 4      | &#9745;   | G          | G (Pass)            |
 | Assignment 5      | &#9745;   | -          | G (Pass)            |
 | Assignment 6      | &#9744;   | -          | G (Pass)            |
 
